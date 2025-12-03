@@ -1,0 +1,165 @@
+m255
+K3
+13
+cModel Technology
+Z0 dH:\Projects\Square-3bit\simulation\qsim
+vsquare3Bit
+Z1 IaB9F;EbRCCO^RF2`V;S5Z3
+Z2 V15HQFJ3hKnG:=ZlGDG><<3
+Z3 dH:\Projects\Square-3bit\simulation\qsim
+Z4 w1764682006
+Z5 8square3Bit.vo
+Z6 Fsquare3Bit.vo
+L0 31
+Z7 OV;L;10.1d;51
+r1
+31
+Z8 !s90 -work|work|square3Bit.vo|
+Z9 o-work work -O0
+Z10 nsquare3@bit
+Z11 !s100 Vb;4c`9c]n?YH]HG5^aK?2
+Z12 !s108 1764682006.842000
+Z13 !s107 square3Bit.vo|
+!i10b 1
+!s85 0
+!s101 -O0
+vsquare3Bit_vlg_check_tst
+Z14 !s100 ^0X:_3S9iac9J3NoKfl4g3
+Z15 I5ZQn48d>_TYNW<R^Xc2;c2
+Z16 V?fbU>o[T<gCR6M@]XOWMz1
+R3
+Z17 w1764682005
+Z18 8square3Bit.vt
+Z19 Fsquare3Bit.vt
+L0 57
+R7
+r1
+31
+Z20 !s108 1764682006.890000
+Z21 !s107 square3Bit.vt|
+Z22 !s90 -work|work|square3Bit.vt|
+R9
+Z23 nsquare3@bit_vlg_check_tst
+!i10b 1
+!s85 0
+!s101 -O0
+vsquare3Bit_vlg_sample_tst
+Z24 !s100 Oj0=94K]LAeFc]Wem_SUY3
+Z25 Im]zCnKX656TTjGDhFgHhK2
+Z26 V>QLVbBGb_UhUaWBblFf^?1
+R3
+R17
+R18
+R19
+L0 29
+R7
+r1
+31
+R20
+R21
+R22
+R9
+Z27 nsquare3@bit_vlg_sample_tst
+!i10b 1
+!s85 0
+!s101 -O0
+vsquare3Bit_vlg_vec_tst
+Z28 !s100 fM>Q5WPNQ9XaLB2a^QbmU2
+Z29 Il^;:Kz]8h>7bKTZbJ^X=I2
+Z30 V8i@k9TZY86?7VU=k`zS4z2
+R3
+R17
+R18
+R19
+Z31 L0 241
+R7
+r1
+31
+R20
+R21
+R22
+R9
+Z32 nsquare3@bit_vlg_vec_tst
+!i10b 1
+!s85 0
+!s101 -O0
+vtopModule
+Z33 !s100 a^Yc^z?LmbE[GRW1znko>0
+Z34 I>C16RgTbfK<oT>VLh[JV^2
+Z35 VO3DHjg0YXjJAzY4ZQRR^E0
+R3
+Z36 w1764729237
+R5
+R6
+L0 31
+R7
+r1
+31
+R8
+R9
+Z37 ntop@module
+!i10b 1
+!s85 0
+Z38 !s108 1764729238.271000
+R13
+!s101 -O0
+vtopModule_vlg_check_tst
+!i10b 1
+Z39 !s100 kQFaQSeJfX9]0e6]CWFc[2
+Z40 ISefmAc0oJW6<lz0C0gI`o2
+Z41 VeEo_4K=cJhM4IkKnY4LVe0
+R3
+R36
+R18
+R19
+L0 57
+R7
+r1
+!s85 0
+31
+Z42 !s108 1764729238.318000
+Z43 !s107 square3Bit.vt|
+R22
+!s101 -O0
+R9
+Z44 ntop@module_vlg_check_tst
+vtopModule_vlg_sample_tst
+!i10b 1
+Z45 !s100 o8H:ki;XQo;W0Z]Kdo0bk0
+Z46 I>886DR1`=m:[Zc0mF0TPg1
+Z47 V8^zeQ:i6;W>gU78FoDco`0
+R3
+R36
+R18
+R19
+L0 29
+R7
+r1
+!s85 0
+31
+R42
+R43
+R22
+!s101 -O0
+R9
+Z48 ntop@module_vlg_sample_tst
+vtopModule_vlg_vec_tst
+!i10b 1
+!s100 h1G@;T>6[X1JT=m8UXRiC2
+IiIM<:]f:i^SH=VFZmc5Fd0
+Z49 V7leheFnWe4]2VnYcAB^CN2
+R3
+R36
+R18
+R19
+R31
+R7
+r1
+!s85 0
+31
+R42
+R43
+R22
+!s101 -O0
+R9
+Z50 ntop@module_vlg_vec_tst
